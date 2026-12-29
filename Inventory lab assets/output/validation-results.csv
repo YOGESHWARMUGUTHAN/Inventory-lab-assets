@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 rows show OK,All 24 rows show OK,PASS ,T01-normal.png
+T02,Missing or empty input,G4 shows MISSING,G4 showed MISSING after deleting B4,PASS,T02-missing.png
+T03,Constraint violation,G6 shows INVALID,G6 showed INVALID after typing critical in D6,PASS,T03-invalid.png
